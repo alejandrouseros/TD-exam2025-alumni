@@ -6,25 +6,25 @@ spec:
   replicas: 2
   selector:
     matchLabels:
-      app: 
+      app: flask
   template:
     metadata:
       labels:
-        app: 
+        app: flask
     spec:
       containers:
-      - name: exam2025
-        image: gcr.io/icai2025/exam2025:latest
-        imagePullPolicy: 
+      - name: flask
+        image: gcr.io/imat-td-2026-202307631/app:latest
+        imagePullPolicy: Always
         ports:
-        - containerPort: 5001
+        - containerPort: 5000
         env:
           - name: GCP_BUCKET_NAME
-            value: "REPLACE_BUCKET_NAME"
+            value: "td-exam2025-repaso-8f42"
         livenessProbe:
-          periodSeconds: 
+          periodSeconds: 15 
           httpGet:
-            path: /probe
-            port: 
+            path: /
+            port: 5000
 
 
