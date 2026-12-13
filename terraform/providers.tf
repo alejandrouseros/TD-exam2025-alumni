@@ -10,7 +10,7 @@ terraform {
 provider "google" {
   credentials = file("/home/aleuseros/gcp-sa-imat-td-2026-202307631.json")
 
-  project = imat-td-2026-202307631
-  region  = europe-west4
-  zone    = europe-west4-a
+  project = "imat-td-2026-202307631"
+  region  = "europe-west4"
+  zone    = "europe-west4-a"
 }
