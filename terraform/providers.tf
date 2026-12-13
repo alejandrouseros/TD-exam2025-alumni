@@ -8,9 +8,9 @@ terraform {
 }
 
 provider "google" {
-  credentials = file("../../icai2025-5f9879654f17.json")
+  credentials = file("/home/aleuseros/gcp-sa-imat-td-2026-202307631.json")
 
-  project = 
-  region  = 
-  zone    = 
+  project = imat-td-2026-202307631
+  region  = europe-west4
+  zone    = europe-west4-a
 }
