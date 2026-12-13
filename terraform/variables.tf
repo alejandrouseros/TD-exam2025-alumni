@@ -22,7 +22,7 @@ variable "gcp-zone" {
 variable "gcp-cluster-name" {
   description = "Cluster name"
   type        = string
-  default     = "repaso-final-cluster"
+  default     = "cluster-repaso"
 }
 
 variable "gcp-node-count" {
